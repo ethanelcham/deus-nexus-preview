@@ -1,0 +1,2 @@
+Fonts: Instrument Serif and Hanken Grotesk, from Google Fonts via Fontsource.
+Both are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
